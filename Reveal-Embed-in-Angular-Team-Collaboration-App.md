@@ -2,12 +2,6 @@ This project was generated with [Infragistics App Builder Code Gen](https://www.
 
 ## Development server
 
-Run `npm start` to build the application, start a web server and open the application in the default browser. The application will open in `http://localhost:4200/` by default.
-
-## Build
-
-Run `npm run build` to build the application into an output directory.
-
 # Step-By-Step Instructions
 The following is a step-by-step to recreate this app from scratch (using the Team Collaboration template from App Builder).
 
