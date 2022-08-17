@@ -1,4 +1,3 @@
-# Using Reveal SDK in a Blazor Server Application
 This tutorial will enable the Reveal SDK in a Blazor Server application.  For a video tutorial, to go to ….
 ## 8 Steps to Dashboards
 The following 8 steps will show you how easy it is to get started with enabling rich data visualizations and dashboards in your Blazor application. There are both client and server configuration that needs to happen.  As Blazor Server is a single project in Visual Studio, we’ll add code to both to get the application up and running.
