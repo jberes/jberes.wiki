@@ -1,5 +1,3 @@
-# Reveal SDK Client in Angular
-
 This project was generated with [Infragistics App Builder Code Gen](https://www.infragistics.com/products/indigo-design/app-builder).
 
 ## Development server
